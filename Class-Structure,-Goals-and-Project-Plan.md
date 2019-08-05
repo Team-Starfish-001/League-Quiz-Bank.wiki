@@ -25,9 +25,14 @@
   1. Can remove 'form' element, since we will submit with axios/fetch.
   2. Unit testing react components - QuizList, Question component.
 
-**August 11**: Finish any simplifying/refactoring work with TeacherCreateQuizView.
-  1. Redux unit tests.
-  2. Milestone 1 complete, achievement unlocked!
+Notes from class:
+Ollie and Robbie added actions and reducer case statements to handle a simpler Question structure, that just has a prompt and an array of options. Each option is an object that contains a text property and a boolean isAnswer property.  We also connected the teacher view to the store and refactored the TeacherCreateQuizView and CreateQuestionObject to handle receiving the state from redux (rather than storing it locally) and to handle the simplified question structure.  When the user clicks 'Save Quiz', the quiz gets logged to the console.
+
+**August 11**: Finish any simplifying/refactoring work with TeacherCreateQuizView, CreateQuestionObject, and the quiz reducer.  Some suggested tasks are:
+  1. There is a bug when calling removeOption and removeQuestion.  There is a bug in the reducer logic. Write a unit test for delete question and delete option, then update the code so that it doesn't delete from the question/option selected to the end of the list.
+  2. Make the option add/remove buttons look nice.
+  3. Make the input components consistent.  Some are inputs and some are the MaterialUI Text field.
+  4. Go through the codebase and see if there are some components we are not using.  Delete those.
 
 **August 18** (with Robbie): Start of work towards second milestone.  Creating nodejs backend endpoints for get quizList and createQuiz
   1. QuizList endpoint returns mock data, createQuiz endpoint prints to backend console
