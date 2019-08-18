@@ -5,3 +5,6 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?B645276F34A1CC32294FB073D
 
 August 4
 https://prod.liveshare.vsengsaas.visualstudio.com/join?6B7EE1FAFA1967270C8F8FCF9EA34E228C1B
+
+August 18
+https://prod.liveshare.vsengsaas.visualstudio.com/join?FA6F2740BCA9684352B19CEDA0C223A88C78
