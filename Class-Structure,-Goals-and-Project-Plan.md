@@ -40,6 +40,6 @@ Ollie and Robbie added actions and reducer case statements to handle a simpler Q
   3. Pull quizList from backend and send quiz using async actions.
 
 **August 25** (with Robbie): Add database (SQLite) and create data models for quiz and question.
-  1. Migrate quiz dispatch call to dashboard.
+  1. Migrate fetchQuizList call to dashboard.
   2. Save a quiz to DB.
   3. Fetch a list of quizes.
