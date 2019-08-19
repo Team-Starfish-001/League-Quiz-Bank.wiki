@@ -39,7 +39,16 @@ Ollie and Robbie added actions and reducer case statements to handle a simpler Q
   2. Introduce redux-thunk and axios/fetch. 
   3. Pull quizList from backend and send quiz using async actions.
 
-**August 25** (with Robbie): Add database (SQLite) and create data models for quiz and question.
-  1. Migrate fetchQuizList call to dashboard.
-  2. Save a quiz to DB.
-  3. Fetch a list of quizes.
+Notes from class:
+Ian, Ollie and Robbie began creating the first async actions for hitting the quiz api.  We installed the redux-thunk library, used applyMiddleware in the createStore call, and created the 3 new actions in the dashboardActions file.  We also added a spinner and a checkbox and fixed some bugs that popped up with updating the isAnswer property on the question options.  
+
+**August 25**: Cleanup the styling in the CreateQuiz view.  Enable submitting the quiz to the saveQuiz endpoint.
+  1. Migrate fetchQuizList call to dashboard.  We want the view to be connected to redux, not the QuizList.
+  2. Connect the remaining fields (description and class) to redux.
+  3. Change the Floating Action Buttons (fab) to regular buttons that have descriptive labels.
+  4. Add better margins, spacing and alignments to the different buttons. Align them so that they look consistent ( they should be aligned to the same 'line' as the options input textboxes). 
+  5. Create async action to post quizzes to the backend (just need to console out once received).
+
+**September 1** (with Robbie TBD): Add database (SQLite) and create data models for quiz and question.
+  1. Save a quiz to DB.
+  2. Fetch a list of quizes.
