@@ -1,3 +1,5 @@
+# Description
+This is a Rest API webapp built with a React/Redux frontend and Express NodeJS API. The goal of the project is to provide an accessible interface for teachers and students of the League to share and take assessments.
 # Learning Materials
 ## NodeJS(API)
 * https://codeburst.io/getting-started-with-node-js-a-beginners-guide-b03e25bca71b
